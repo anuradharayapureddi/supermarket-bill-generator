@@ -18,13 +18,16 @@ A Python-based console application that simulates a basic real-world supermarket
 
 
 🛠️ Technologies
-Python
-datetime
-os
-Lists & Dictionaries
-Loops & Conditions
-Exception Handling
-File Handling
+
+
+
+Python,
+datetime,
+os,
+Lists & Dictionaries,
+Loops & Conditions,
+Exception Handling,
+File Handling.
 
 
 
