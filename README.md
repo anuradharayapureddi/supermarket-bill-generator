@@ -1,6 +1,7 @@
 A Python-based console application that simulates a basic real-world supermarket billing process.
 
 ✨ Features
+
 👤 Customer details
 🧾 Automatic bill number
 🛍️ Multiple product selection
@@ -37,6 +38,8 @@ python supermarket.py
 
 
 🔄 Workflow
+
+
 Customer Details
       ↓
 Select Products
@@ -57,6 +60,8 @@ Save Bill
 
 
 🚀 Future Enhancements
+
+
 Product search
 Cart management
 Stock management
