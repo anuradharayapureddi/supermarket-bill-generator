@@ -11,6 +11,11 @@ A Python-based console application that simulates a basic real-world supermarket
 📅 Date & time generation
 💾 Bill automatically saved as a .txt file
 📁 Automatic Bills folder creation
+
+
+
+
+
 🛠️ Technologies
 Python
 datetime
@@ -19,8 +24,15 @@ Lists & Dictionaries
 Loops & Conditions
 Exception Handling
 File Handling
+
+
+
 ▶️ Run the Project
 python supermarket.py
+
+
+
+
 🔄 Workflow
 Customer Details
       ↓
@@ -37,6 +49,10 @@ Calculate GST
 Generate Bill
       ↓
 Save Bill
+
+
+
+
 🚀 Future Enhancements
 Product search
 Cart management
@@ -46,6 +62,14 @@ UPI/Card payment
 Database integration
 Admin dashboard
 Sales reports
+
+
+
+
+
+
+
+
 👩‍💻 Author
 
 Anuradha Rayapureddi
